@@ -206945,6 +206945,43 @@
         {
             "type": "Feature",
             "properties": {
+                "reg_no": "新北府教幼字第1151499839永和0046之3號",
+                "reg_docno": "北府社兒字第1001683821號",
+                "reg_date": "2012\/01\/31",
+                "title": "新北市私立光學園幼兒園",
+                "owner": "",
+                "city": "新北市",
+                "town": "永和區",
+                "type": "私立",
+                "address": "[234]竹林路176號3樓",
+                "floor": "3樓",
+                "size": "305.2平方公尺",
+                "size_in": "305.2平方公尺",
+                "size_out": "",
+                "tel": "(02)29290012",
+                "url": "",
+                "count_approved": "68",
+                "shuttle": "",
+                "pre_public": "無",
+                "is_free5": "",
+                "is_after": "無",
+                "penalty": "有",
+                "has_slip": "no",
+                "id": "bab6197f-98ed-4e1b-9d8b-f2746ea3a406",
+                "monthly": 2000,
+                "is_active": 1
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.520354,
+                    25.009962
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "reg_no": "府教學前字第1100069807號",
                 "reg_docno": "府教特字第0940124460號",
                 "reg_date": "2005\/10\/28",
@@ -214618,7 +214655,7 @@
                 "size_in": "286.3平方公尺",
                 "size_out": "2,771.78平方公尺",
                 "tel": "(07)8212448#115",
-                "url": "www.qzps.edu.kh.tw",
+                "url": "",
                 "count_approved": "136",
                 "shuttle": "",
                 "pre_public": "無",
