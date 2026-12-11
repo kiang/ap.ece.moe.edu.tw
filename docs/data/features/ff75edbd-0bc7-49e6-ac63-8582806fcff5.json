@@ -1,0 +1,37 @@
+{
+    "type": "Feature",
+    "properties": {
+        "reg_no": "北市幼兒園證字第828號",
+        "reg_docno": "北市教前字第1153020465號",
+        "reg_date": "2026\/12\/02",
+        "title": "國立臺灣師範大學附屬高級中學員工子女非營利幼兒園（委託社團法人新竹市教保人員協會辦理）",
+        "owner": "",
+        "city": "臺北市",
+        "town": "大安區",
+        "type": "非營利",
+        "address": "[106]信義路3段147巷11弄25號",
+        "floor": "",
+        "size": "",
+        "size_in": "",
+        "size_out": "",
+        "tel": "申請中",
+        "url": "評鑑情形：",
+        "count_approved": "75",
+        "shuttle": "",
+        "pre_public": "無",
+        "is_free5": "",
+        "is_after": "無",
+        "penalty": "無",
+        "has_slip": "no",
+        "id": "ff75edbd-0bc7-49e6-ac63-8582806fcff5",
+        "monthly": 2000,
+        "is_active": 1
+    },
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            "121.542746",
+            "25.034824"
+        ]
+    }
+}
