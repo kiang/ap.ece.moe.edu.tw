@@ -24313,6 +24313,43 @@
         {
             "type": "Feature",
             "properties": {
+                "reg_no": "府授教幼字第1150662056號",
+                "reg_docno": "府授教幼字第1150662056號",
+                "reg_date": "2026\/10\/12",
+                "title": "新竹縣私立國際蒙特梭利蓉新幼兒園",
+                "owner": "",
+                "city": "新竹縣",
+                "town": "竹北市",
+                "type": "私立",
+                "address": "[302]隘口一街235號",
+                "floor": "",
+                "size": "",
+                "size_in": "",
+                "size_out": "",
+                "tel": "申請中",
+                "url": "",
+                "count_approved": "178",
+                "shuttle": "",
+                "pre_public": "無",
+                "is_free5": "",
+                "is_after": "無",
+                "penalty": "無",
+                "has_slip": "no",
+                "id": "1523addf-c75a-416f-918a-70270f3d95dd",
+                "monthly": 2000,
+                "is_active": 1
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "121.043225",
+                    "24.803952"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "reg_no": "府教特二字第1152441123號",
                 "reg_docno": "府教特一字第1052429709號",
                 "reg_date": "2016\/08\/01",
@@ -79715,7 +79752,7 @@
                 "size": "1,682.79平方公尺",
                 "size_in": "1,463.41平方公尺",
                 "size_out": "219.38平方公尺",
-                "tel": "(02)26574158#718",
+                "tel": "(02)26574158#710",
                 "url": "http:\/\/210.243.2.9\/eweb\/ew39",
                 "count_approved": "196",
                 "shuttle": "",
@@ -273824,7 +273861,7 @@
                 "pre_public": "113-115",
                 "is_free5": "",
                 "is_after": "無",
-                "penalty": "無",
+                "penalty": "有",
                 "has_slip": "no",
                 "id": "f5f6e6f0-65df-4832-b6a7-15507345be06",
                 "monthly": 3750,
