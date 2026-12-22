@@ -73537,7 +73537,7 @@
                 "size_in": "230平方公尺",
                 "size_out": "667.56平方公尺",
                 "tel": "(07)6113804#27",
-                "url": "http:\/\/www.xtn.ks.edu.tw\/",
+                "url": "https:\/\/www.xtn.kh.edu.tw\/",
                 "count_approved": "76",
                 "shuttle": "",
                 "pre_public": "無",
@@ -103049,7 +103049,7 @@
         {
             "type": "Feature",
             "properties": {
-                "reg_no": "新北府教幼字第1140885432新店0088號",
+                "reg_no": "新北市教幼字第1151499839新店0088之1號",
                 "reg_docno": "新北府教幼字第1141745439號",
                 "reg_date": "2025\/09\/10",
                 "title": "中信國際學校財團法人新北市私立中信高級中等學校附設幼兒園",
@@ -109982,7 +109982,7 @@
                 "size_in": "435.61平方公尺",
                 "size_out": "1,006.9平方公尺",
                 "tel": "(07)6701129#25",
-                "url": "https:\/\/class.kh.edu.tw\/30156",
+                "url": "class.kh.edu.tw\/30156",
                 "count_approved": "45",
                 "shuttle": "",
                 "pre_public": "無",
@@ -155990,6 +155990,43 @@
                 "coordinates": [
                     "120.565089",
                     "23.964519"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "reg_no": "中市教幼字第1150113660號",
+                "reg_docno": "府社幼字第0960278993號",
+                "reg_date": "2007\/10\/05",
+                "title": "慈明學校財團法人臺中市慈明高級中等學校附設私立幼兒園",
+                "owner": "",
+                "city": "臺中市",
+                "town": "太平區",
+                "type": "私立",
+                "address": "[411]光德路388號",
+                "floor": "1樓",
+                "size": "2,425.92平方公尺",
+                "size_in": "1,295.58平方公尺",
+                "size_out": "1,130.34平方公尺",
+                "tel": "(04)22713918",
+                "url": "http:\/\/nu.tmhs.tcc.edu.tw\/courses",
+                "count_approved": "180",
+                "shuttle": "",
+                "pre_public": "113-115",
+                "is_free5": "",
+                "is_after": "無",
+                "penalty": "有",
+                "has_slip": "no",
+                "id": "8b2273d5-7353-47a6-a36a-32caa10decb4",
+                "monthly": 2000,
+                "is_active": 1
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.723496,
+                    24.104626
                 ]
             }
         },
@@ -250477,7 +250514,7 @@
                 "pre_public": "無",
                 "is_free5": "",
                 "is_after": "無",
-                "penalty": "無",
+                "penalty": "有",
                 "has_slip": "no",
                 "id": "df4abfac-7c76-48fb-8c59-83789919d238",
                 "monthly": 2000,
