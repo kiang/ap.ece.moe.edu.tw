@@ -5,9 +5,9 @@
         "reg_docno": "府社婦字第0930105863號",
         "reg_date": "2004\/10\/07",
         "title": "新竹市私立米羅幼兒園",
-        "owner": "游雅雯",
+        "owner": "",
         "city": "新竹市",
-        "town": "新竹市",
+        "town": "東區",
         "type": "私立",
         "address": "[300]建中路156、158及160號1-3樓",
         "floor": "1,2,3樓",
@@ -21,7 +21,7 @@
         "pre_public": "無",
         "is_free5": "",
         "is_after": "無",
-        "penalty": "無",
+        "penalty": "有",
         "has_slip": "no",
         "id": "accd7c9a-730c-46a0-b919-fd6421042fca",
         "monthly": 21349,
@@ -30,8 +30,8 @@
     "geometry": {
         "type": "Point",
         "coordinates": [
-            120.996189,
-            24.803052
+            "120.978008",
+            "24.777453"
         ]
     }
 }

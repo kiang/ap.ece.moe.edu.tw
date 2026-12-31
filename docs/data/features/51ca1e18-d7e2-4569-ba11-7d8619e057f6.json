@@ -5,9 +5,9 @@
         "reg_docno": "(75)府社福托字第83865號",
         "reg_date": "1986\/09\/30",
         "title": "新竹市私立華興幼兒園",
-        "owner": "白欣蓉",
+        "owner": "",
         "city": "新竹市",
-        "town": "新竹市",
+        "town": "東區",
         "type": "私立",
         "address": "[300]東山街22號1-2樓",
         "floor": "1-2",
@@ -17,7 +17,7 @@
         "tel": "(03)5714730",
         "url": "",
         "count_approved": "69",
-        "shuttle": "",
+        "shuttle": "\t\t",
         "pre_public": "113-115",
         "is_free5": "",
         "is_after": "無",
@@ -30,8 +30,8 @@
     "geometry": {
         "type": "Point",
         "coordinates": [
-            120.980259,
-            24.796013
+            "120.980259",
+            "24.796013"
         ]
     }
 }
